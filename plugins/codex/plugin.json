@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tovana",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tovana for AI coding agents: impact, evidence and links across your repositories, and ticket briefs. Read-only.",
   "author": {
     "name": "Tovana AI"
@@ -12,5 +12,13 @@
     "mcp",
     "code-context",
     "impact-analysis"
-  ]
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Tovana",
+        "logo": "./assets/tovana-logo.png"
+      }
+    }
+  }
 }

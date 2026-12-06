@@ -1,7 +1,7 @@
 {
   "name": "tovana",
   "displayName": "Tovana",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tovana for AI coding agents: impact, evidence and links across your repositories, and ticket briefs. Read-only.",
   "author": {
     "name": "Tovana AI"
