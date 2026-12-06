@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tovana": {
+      "serverUrl": "https://app.tovana.ai/mcp/"
+    }
+  }
+}

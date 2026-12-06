@@ -1,0 +1,18 @@
+{
+  "name": "tovana",
+  "owner": {
+    "name": "Tovana AI",
+    "url": "https://tovana.ai"
+  },
+  "metadata": {
+    "description": "Tovana for AI coding agents: impact, evidence and links across your repositories, and ticket briefs. Read-only."
+  },
+  "plugins": [
+    {
+      "name": "tovana",
+      "source": "./plugins/claude-code",
+      "description": "Tovana for AI coding agents: impact, evidence and links across your repositories, and ticket briefs. Read-only.",
+      "category": "development"
+    }
+  ]
+}
